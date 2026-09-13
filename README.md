@@ -6,6 +6,7 @@
   * [CSS](#css)
   * [Java](#java)
   * [Javascript](#javascript)
+  * [TypeScript](#typescript)
   * [PHP](#php)
   * [Python](#python)
   * [Haskell](#haskell)
@@ -123,6 +124,12 @@ Search words: JS, ES5, ES6, ES2017
 #### Videos
 
 * 🆓🎥 [What the heck is the event loop anyway?](https://youtu.be/8aGhZQkoFbQ) &mdash; Talk: Overview on the Javascript event loop. (26:52).
+
+### TypeScript
+
+#### Learning
+
+* 🆓📘 [The Concise TypeScript Book](https://github.com/gibbok/typescript-book) &mdash; A concise, free and open-source guide to TypeScript.
 
 #### React
 
